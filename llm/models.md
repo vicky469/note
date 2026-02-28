@@ -1,0 +1,1 @@
+Qwen3 Coder 30B for most of my local coding

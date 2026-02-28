@@ -1,0 +1,20 @@
+# obsidian
+.obsidian/appearance.json
+.obsidian/hotkeys.json
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/app.json
+.obsidian/graph.json
+.obsidian/types.json
+.obsidian/templates.json
+.obsidian/daily-notes.json
+.obsidian/zk-prefixer.json
+.obsidian/themes
+.obsidian/plugins
+.obsidian/plugins-backups/
+.obsidian/core-plugins.json
+.obsidian/community-plugins.json
+.obsidian/core-plugins-migration.json
+
+# Exclude macOS Finder (System Explorer) View States
+.DS_Store
